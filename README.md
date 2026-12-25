@@ -1,5 +1,5 @@
 # InsightIQ: Business Intelligence & Sales Analytics Platform
-Week 1, ReadyNest Winter Internship 2026-27 (Data Analytics).
+
 
 Folders: `data/`, `notebooks/`, `reports/`.
 
