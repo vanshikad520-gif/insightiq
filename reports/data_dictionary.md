@@ -3,6 +3,7 @@ Source: Brazilian E-Commerce Public Dataset by Olist (Kaggle). Currency: BRL.
 Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 Data period: 2016 to 2018. It is historical data, used to demonstrate the analysis method.
+This project uses 5 of the 9 files. Geolocation, payments, reviews and sellers are not used. Date columns are stored as text in the CSVs; the types below show what they represent.
 
 ## olist_orders_dataset.csv
 | Column | Type | Meaning |
